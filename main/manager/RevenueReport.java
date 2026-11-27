@@ -130,4 +130,3 @@ public class RevenueReport implements ManagerReport {
         } while (choice != 9);
     }
 }
-
