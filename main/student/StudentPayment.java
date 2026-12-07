@@ -52,7 +52,7 @@ public class StudentPayment {
         }
 
         // ONLY PENDING BOOKINGS CAN BE PAID
-        if (!booking[6].equalsIgnoreCase("Pending Payment")) {
+        if (!booking[6].equalsIgnoreCase("Pending")) {
             throw new IllegalStateException(
                     "Only bookings awaiting payment can be paid.");
         }
